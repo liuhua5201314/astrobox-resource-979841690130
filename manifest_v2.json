@@ -1,0 +1,69 @@
+{
+  "item": {
+    "id": "979841690130",
+    "restype": "watchface",
+    "name": "掘地求生",
+    "description": "《掘地求升》小米手环  原生应用横屏移植版。玩家操控大缸中的迪奥根尼，凭一把大锤钩挂撑跳，攀越魔鬼烟囱、橘子地狱、冰山与太空塔等 11 大经典区域。支持原作相对拖动摇杆、左右手切换与双槽自动存档，随时挑战手环极限攀爬！\nps：比较考心态哦，虽然有存档功能\n\n目前适配设备及固件如下：\n小米手环9，固件：3.1.35\n小米手环9pro，固件：3.1.190\n小米手环10，固件：3.1.33\n小米手环10pro，固件：3.101.043\n小米手环11，固件：4.100.179\n\n没适配的请不要下载，否则后果自负",
+    "preview": [
+      "media/65860.png",
+      "media/65859.png",
+      "media/65858.png",
+      "media/65866.png"
+    ],
+    "icon": "media/65856.png",
+    "cover": "media/65865.png",
+    "author": [
+      {
+        "name": "bandbbs_487470",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ 交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=17xcjfd/jaTEzK3w35f95osUCW/r6O2Q6%2BZIgdWPyNOmV9tiNrHSBheEo8C6HjO0&busi_data=eyJncm91cENvZGUiOiI5Nzk0MDkwMTQiLCJ0b2tlbiI6IndsNTVWeGF3K1dSRnQ4Y3RUZGI3QVl4ZXNONEV5YWVxU05RWXBOYkhzODZ2UHNETEk5eUlrQTAvTUlaSzdQT2YiLCJ1aW4iOiIzNDUxOTgyMjg1In0=&data=DANk0njLxEyfBEhz8Zu5Tk8gVH7nffYYSnwMYCFJhCDIhPl801JnffCaZaERu19S6stmI3K74Jl1p-njFzoKlL1RDRUTRG1H5Qvc4t5vn_8&svctype=5&tempid=h5_group_info",
+      "icon": "wechat-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.74",
+      "file_name": "downloads/掘地求生_S11_小米手环10_3.1.33.bin",
+      "versionCode": 65610
+    },
+    "xmb10nfc": {
+      "version": "1.0.74",
+      "file_name": "downloads/掘地求生_S11_小米手环10_3.1.33.bin",
+      "versionCode": 65610
+    },
+    "xmb10p": {
+      "version": "1.0.74",
+      "file_name": "downloads/掘地求生_S11_小米手环10Pro_3.101.043.bin",
+      "versionCode": 65610
+    },
+    "xmb11": {
+      "version": "1.0.74",
+      "file_name": "downloads/掘地求生_S11_小米手环11_4.100.179.bin",
+      "versionCode": 65610
+    },
+    "xmb11nfc": {
+      "version": "1.0.74",
+      "file_name": "downloads/掘地求生_S11_小米手环11_4.100.179.bin",
+      "versionCode": 65610
+    },
+    "xmb9": {
+      "version": "1.0.74",
+      "file_name": "downloads/掘地求生_S11_小米手环9NFC_3.1.35.bin",
+      "versionCode": 65610
+    },
+    "xmb9p": {
+      "version": "1.0.74",
+      "file_name": "downloads/掘地求生_S11_小米手环9Pro_3.1.190.bin",
+      "versionCode": 65610
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
